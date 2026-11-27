@@ -28,7 +28,7 @@ For 1024px images, the classic image style, transparent backgrounds, animated ex
 
 ## Origin of the data
 
-The dataset was compiled independently by RepDB. All images are original works generated with AI tooling commissioned by RepDB — not copied or derived from any third-party exercise dataset or image library. The dataset's structure and selection are protected as a database (sui generis database right, §§ 87a ff. UrhG) independently of the copyright status of individual images.
+The dataset was compiled and produced independently by RepDB. Its illustrations and texts are created in RepDB's own multi-step production process, under human direction, selection and review, with AI tools used as one of the steps. Nothing in the dataset is copied or derived from a third-party exercise dataset or image library. The dataset's structure and selection are protected as a database (sui generis database right, §§ 87a ff. UrhG) independently of the copyright status of individual assets.
 
 ## Licensor & contact
 
