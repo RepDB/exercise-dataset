@@ -27,7 +27,7 @@ If it saves you time, a star helps the next developer find it.
 
 ## Exercise animations and GIFs
 
-The free set is still pictures. If your app needs motion, **RepDB Standard** has looping animations for 551 of the 708 exercises. Every clip has a transparent background and the same character, so the animations sit on light, dark or branded screens and the library looks like one product.
+The free set comes with still illustrations. **RepDB Standard** includes 857 exercises, with looping animations for 668 of them. Every clip has a transparent background and the same character, so the animations sit on light, dark or branded screens and the library looks like one product.
 
 <a href="https://repdb.co/exercise-animations/?utm_source=github-readme">
   <img src="premium-samples/bent-over-db-row.webp" width="260" alt="Bent-over dumbbell row animation with muscle highlighting on a transparent background" />
@@ -178,14 +178,14 @@ The [`premium-samples/`](premium-samples/) folder holds one **Standard** exercis
 
 ## Free vs. Standard
 
-Counts checked **November 14, 2026**: this free snapshot contains **708 exercises**, and so does the paid catalog. Standard animates **551 of them**; the other **157** are static holds and stretches with still illustrations.
+**Standard v1.57** (December 26, 2026) includes all **708 exercises** in this free snapshot plus **149 more**.
 
 | | **Free** (this repo) | [**Standard**](https://repdb.co/pricing/?utm_source=github-readme) |
 |---|---|---|
-| Exercises | 708 | 708 |
+| Exercises | 708 | 857 |
 | Still illustrations | flat style · solid background · 512×512 WebP | flat **+ classic** · 1024×1024 WebP, classic on a transparent background |
 | Character | — | one consistent character with the target muscles highlighted |
-| Animation | — | looping animations for **551 exercises** on transparent backgrounds, plus MP4 and GIF copies on white |
+| Animation | — | looping animations for **668 exercises** on transparent backgrounds, plus MP4 and GIF copies on white |
 | Muscle heatmap | muscle icons (`images/muscles/`) | front + back body layers to colour from your own data |
 | Data | JSON + WebP | JSON **and SQLite**, relations graph, workout templates, AI embeddings |
 | Languages | EN · DE · ES | EN · DE · ES · **FR** |
@@ -218,7 +218,7 @@ RepDB works differently from a hosted API: you get files and keep them, so there
 The free set has the two poses a simple GIF needs, and [the snippet above](#exercise-gifs-from-the-free-images) fades them into one. Real motion is in Standard: every animated exercise comes as a transparent WebP loop plus 512×512 MP4 and GIF copies on white. See the [exercise GIFs page](https://repdb.co/exercise-gifs/?utm_source=github-readme).
 
 **How often is it updated?**
-The free set follows every RepDB release; each one is a dated [GitHub release](https://github.com/RepDB/exercise-dataset/releases) here. What changed, release by release: [repdb.co/updates](https://repdb.co/updates/?utm_source=github-readme).
+This repository contains a free snapshot that may lag behind Standard. See [GitHub releases](https://github.com/RepDB/exercise-dataset/releases) for free snapshots and the [RepDB changelog](https://repdb.co/updates/?utm_source=github-readme) for Standard updates.
 
 ## Links
 
