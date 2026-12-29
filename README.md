@@ -21,6 +21,8 @@
 
 **[Download the free ZIP](https://cdn.repdb.co/repdb-assets/site/repdb-free.zip)** &nbsp;·&nbsp; **[Browse all 708 exercises](https://exercise-dataset.com/)** &nbsp;·&nbsp; **[Exercise animations](https://repdb.co/exercise-animations/?utm_source=github-readme)**
 
+[Free tier FAQ](#free-tier-faq) · [Attribution examples](ATTRIBUTION.md) · [Quickstart](#quickstart)
+
 If it saves you time, a star helps the next developer find it.
 
 </div>
@@ -66,10 +68,52 @@ This repository is the free public edition of [RepDB](https://repdb.co/?utm_sour
 
 All of it is original work made for RepDB, not scraped from other sites. And it is files, not an API: no key, no rate limit, no monthly bill. Copy it into your app and it keeps working.
 
+## Free tier FAQ
+
+These examples explain the [Free Tier License](LICENSE-DATA.md). If your case is different, email [support@repdb.co](mailto:support@repdb.co) with an example of what users see and what they can download.
+
+### Do I need to credit RepDB on every exercise screen?
+
 > [!IMPORTANT]
-> **Attribution is required.** Put a visible link, **"Exercise data by RepDB (repdb.co)"**, on your app's about or credits screen, in your project's README, or in your website footer. That is the price of the free tier. The link may be `rel="nofollow"`.
+> **Attribution is required.** One visible link is enough. Add [Exercise data by RepDB (repdb.co)](https://repdb.co) to your app's About or Credits screen, your project's README or your website footer. You don't need a credit under every exercise. The link may use `rel="nofollow"`.
 
 Copy-paste versions in Markdown, HTML and as app credits are in [`ATTRIBUTION.md`](ATTRIBUTION.md).
+
+### Can I use the free dataset in a paid app?
+
+Yes. The free tier covers apps with subscriptions, ads or paid features. Several gyms can use your coaching platform under your brand. If each gym gets its own branded copy, contact us about licensing. Keep the credit visible and the files inside your product.
+
+### Why does the preview say CC BY-NC?
+
+The preview pack is a separate download for non-commercial use under CC BY-NC 4.0. For a paid app, use this repository's [exercise data](exercises.json) and [flat illustrations](images/flat/). The files in [`premium-samples/`](premium-samples/) are for evaluation only, even if you credit RepDB.
+
+### Can I bundle the files in an iOS or Android app?
+
+Yes. You can ship the JSON and WebP files in your App Store or Google Play build, use just a subset, or cache them on the device for offline use. A web app can cache them for offline use too.
+
+### Can I serve exercises through my own backend or CDN?
+
+Yes. Serving records and images to your own app counts as in-app use. For example, you can store the JSON in your database and serve images from your own storage or CDN using signed URLs. A public website can load the images it displays. Don't publish a browsable bucket, a JSON index linking to the full image collection, a bulk download or an API for other developers.
+
+### Can I open-source my app?
+
+Yes. Publish your code and link to this repository in your build instructions. Fetch the data and images at build time. Keep the raw files and modified copies out of your public repository.
+
+### Can I translate the instructions or add my own coaching notes?
+
+Yes. You can store translations and edits alongside the original exercise IDs in your own database. Use them in your app and keep the translated dataset private.
+
+### Can I animate the two poses or change the artwork?
+
+You can resize, crop, recolour or remove the background with conventional editing tools. You can also alternate the two poses with CSS or [make a crossfade GIF](#exercise-gifs-from-the-free-images). Do not use the images as input or references for generative AI, including to generate intermediate frames.
+
+### Can I show the illustrations in store screenshots?
+
+Yes, when they appear in your actual app interface. You can show those screens in store listings and on your product website. The free tier doesn't cover using the illustrations on their own as advertising artwork.
+
+### Can a coach export a client's workout as a PDF?
+
+Yes. Embed the relevant illustrations next to the exercises in that client's plan. We recommend adding the credit in the PDF footer too. Don't offer the illustrations as a separate download or an exercise catalogue.
 
 ## License (summary)
 
@@ -174,7 +218,7 @@ Names, descriptions, instructions and tips ship in **English, German and Spanish
 
 ## `premium-samples/`: paid-tier preview (evaluation only)
 
-The [`premium-samples/`](premium-samples/) folder holds one **Standard** exercise, classic stills plus a looping animation on a transparent background, so you can judge the paid files before buying. It is **evaluation-only**: not for production, not for redistribution (license term 6). More exercises are in the [animation gallery](https://repdb.co/exercise-animations/?utm_source=github-readme).
+The [`premium-samples/`](premium-samples/) folder includes classic stills and a looping animation for the bent-over dumbbell row, plus a glute bridge animation with the optional female character. These files are **evaluation-only** (license term 6). More exercises are in the [animation gallery](https://repdb.co/exercise-animations/?utm_source=github-readme).
 
 ## Free vs. Standard
 
@@ -207,9 +251,6 @@ Starter apps that ship this dataset:
 
 **Is there a free exercise API?**
 You don't need one for this data. `https://exercise-dataset.com/exercises.json` is a static file you can call like an endpoint, with no key and no rate limit. For a real app, copy the JSON and images into your project so nothing depends on our hosting.
-
-**Can I use it in a commercial app?**
-Yes. In-app use is free, paid apps included, as long as the "Exercise data by RepDB (repdb.co)" credit is visible. You may not republish the data as your own dataset or API.
 
 **Looking for an ExerciseDB alternative?**
 RepDB works differently from a hosted API: you get files and keep them, so there is no subscription, no rate limit and no service to go offline. Start with the free set here; Standard adds animations, GIFs and MP4s.
